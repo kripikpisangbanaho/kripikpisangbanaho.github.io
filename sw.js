@@ -1,9 +1,10 @@
 // Service Worker untuk PWA Offline-First SIM Banaho
-const CACHE_NAME = 'banaho-v2';
+const CACHE_NAME = 'banaho-v3';
 
 const APP_SHELL = [
     './',
     './index.html',
+    './logo-banaho.jpg',
     './manifest.webmanifest'
 ];
 
